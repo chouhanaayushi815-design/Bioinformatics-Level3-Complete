@@ -1,0 +1,10 @@
+{
+  "tool": "NCBI BLAST",
+  "program": "BLASTN",
+  "query_accession": "NR_024570.1",
+  "query_record_length_bp": 1450,
+  "database": "rRNA_typestrains/16S ribosomal_RNA",
+  "search_strategy": "Megablast / highly similar sequences",
+  "RID": "KCYCWF2K014",
+  "note": "The included query_sequence.fasta is the full 1450-nt reference record. The saved BLAST top-five values were transcribed from user-provided result screenshots."
+}
